@@ -1,0 +1,12 @@
+{
+  "name": "Tag Prompt Builder",
+  "description": "Dropdown-driven tag prompt builder for ComfyUI",
+  "version": "1.0.0",
+  "id": "PromptTagBuilder",
+  "reference": "https://github.com/Cordux/ComfyUI-PromptTagBuilder",
+  "files": "[https://github.com/Cordux/ComfyUI-PromptTagBuilder]",
+  "author": "Cordux",
+  "license": "MIT",
+  "install_type" "git-clone",
+  "main": "tag_prompt_builder.py"
+}
