@@ -1,0 +1,166 @@
+{
+  "nsfw": [
+    "none",
+    "nsfw, explicit",
+    "nsfw",
+    "nsfw, suggestive"
+  ],
+  "quality": [
+    "none",
+    "masterpiece, best quality",
+    "masterpiece, best quality, absurdres",
+    "masterpiece, best quality, absurdres, highres",
+    "best quality, high quality",
+    "high quality",
+    "normal quality",
+    "masterpiece, best quality, very aesthetic",
+    "masterpiece, best quality, newest"
+  ],
+  "style": [
+    "none",
+    "anime",
+    "realistic",
+    "semi-realistic",
+    "chibi",
+    "sketch",
+    "lineart",
+    "watercolor",
+    "oil painting",
+    "cel shaded",
+    "flat colors"
+  ],
+  "character_count": [
+    "none",
+    "1girl, solo",
+    "1boy, solo",
+    "2girls",
+    "2boys",
+    "1girl, 1boy",
+    "3girls",
+    "3boys",
+    "4girls",
+    "5girls",
+    "6+girls",
+    "multiple girls",
+    "multiple boys",
+    "solo focus"
+  ],
+  "background": [
+    "none",
+    "simple background",
+    "white background",
+    "black background",
+    "grey background",
+    "transparent background",
+    "gradient background",
+    "detailed background",
+    "blurry background",
+    "outdoors",
+    "indoors",
+    "outdoors, nature",
+    "outdoors, forest",
+    "outdoors, beach",
+    "outdoors, sky",
+    "outdoors, city",
+    "outdoors, street",
+    "outdoors, park",
+    "outdoors, cherry blossoms",
+    "indoors, room",
+    "indoors, bedroom",
+    "indoors, classroom",
+    "indoors, library",
+    "indoors, cafe"
+  ],
+  "lighting": [
+    "none",
+    "natural lighting",
+    "soft lighting",
+    "dramatic lighting",
+    "backlighting",
+    "rim lighting",
+    "volumetric lighting",
+    "sunset lighting",
+    "moonlight",
+    "studio lighting",
+    "cinematic lighting"
+  ],
+  "camera": [
+    "none",
+    "close-up",
+    "portrait",
+    "upper body",
+    "cowboy shot",
+    "full body",
+    "from above",
+    "from below",
+    "from side",
+    "from behind",
+    "dutch angle"
+  ],
+  "pose": [
+    "none",
+    "standing",
+    "sitting",
+    "lying down",
+    "kneeling",
+    "walking",
+    "running",
+    "jumping",
+    "reaching out",
+    "arms crossed",
+    "hand on hip",
+    "peace sign",
+    "waving"
+  ],
+  "time": [
+    "none",
+    "day",
+    "night",
+    "dawn",
+    "dusk",
+    "sunset",
+    "sunrise",
+    "golden hour",
+    "blue hour"
+  ],
+  "expression": [
+    "none",
+    "smile",
+    "grin",
+    "smirk",
+    "laughing",
+    "blushing",
+    "embarrassed",
+    "angry",
+    "sad",
+    "crying",
+    "surprised",
+    "serious",
+    "neutral expression"
+  ],
+  "negative_quality": [
+    "none",
+    "lowres, bad quality",
+    "lowres, bad quality, worst quality",
+    "lowres, worst quality, bad quality, jpeg artifacts"
+  ],
+  "negative_anatomy": [
+    "none",
+    "bad anatomy, bad hands",
+    "bad anatomy, bad hands, missing fingers",
+    "bad anatomy, bad hands, extra fingers, mutated hands, poorly drawn hands"
+  ],
+  "negative_artifacts": [
+    "none",
+    "blurry, deformed, ugly"
+  ],
+  "negative_composition": [
+    "none",
+    "cropped, out of frame, bad composition"
+  ],
+  "text_issues": [
+    "none",
+    "signature, watermark, text",
+    "signature, watermark, text, username, artist name"
+  ]
+}
