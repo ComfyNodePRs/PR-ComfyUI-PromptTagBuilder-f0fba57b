@@ -1,6 +1,7 @@
 # Tag Prompt Builder for ComfyUI
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-Custom%20Node-blue)](https://github.com/Comfy-Org/ComfyUI)
+[![Install via ComfyUI Manager](https://img.shields.io/badge/Install%20via-ComfyUI%20Manager-green)](https://registry.comfy.org/publishers/cordux/nodes/ComfyUI-PromptTagBuilder)
 
 A flexible ComfyUI custom node that simplifies prompt building through organized dropdown categories. Works with any tag-based prompting system including Danbooru-style models (Illustrious, Pony Diffusion, NovelAI), Stable Diffusion, and more.
 
@@ -53,6 +54,12 @@ ComfyUI/
         ├── __init__.py (optional)
         └── README.md
 ```
+
+### Method 3: ComfyUI Manager
+
+1. search for `ComfyUI-PromptTagBuilder` and click install
+2. Restart ComfyUI
+
 
 ## Usage
 
